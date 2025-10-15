@@ -1,5 +1,21 @@
 import styles from '../styles/Presentation.module.css'
+import Principal from './Principal';
+import { useEffect, useState } from 'react';
 function Presentation(){
+    const [mostrarPagina, setMostrarPagina] = useState(false);
+
+  useEffect(() => {
+    
+    const timer = setTimeout(() => {
+      setMostrarPagina(true);
+    }, 10000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (mostrarPagina) {
+    return <Principal />;
+  }
 
     return(
         <section className={styles.ContenedorPresentacion}>

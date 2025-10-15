@@ -1,0 +1,21 @@
+.HeaderPaginaPrincipal{
+    height: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    animation: aparecer 1s ease forwards;
+    gap: 2rem;
+    margin: 1rem;
+}
+button{
+    width: 100%;
+}
+
+@keyframes aparecer {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
