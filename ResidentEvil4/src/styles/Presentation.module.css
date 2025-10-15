@@ -1,0 +1,85 @@
+.ContenedorPresentacion{
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-color: #1C1E22;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 1rem;
+}
+.TituloResident{
+    color: white;
+    font-family: "IM FELL Great Primer", serif;
+    font-size: 7vw;
+    font-weight:20;
+    animation: aparecer 5s ease-in forwards, desaparecer 3s ease-out 6s forwards;
+        
+}
+#CuatroTitulo{
+    color: rgb(141, 21, 21);
+}
+
+
+@keyframes aparecer {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes desaparecer {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+
+@media(min-width: 1024px) {
+    .ContenedorPresentacion{
+        display: flex;
+        width: 100%;
+        height: auto;
+        background-color: #1C1E22;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        gap: 1rem;
+    }
+    .TituloResident{
+        color: white;
+        font-family: "IM FELL Great Primer", serif;
+        font-size: 4vw;
+        font-weight:20;
+        animation: aparecer 5s ease-in forwards, moverHeader 3s ease-out 5s forwards;
+        
+    }
+    #CuatroTitulo{
+        color: rgb(141, 21, 21);
+    }
+
+    @keyframes aparecer {
+        from{
+            opacity: 0;
+        }
+        to{
+            opacity: 1;
+        }
+    }
+
+
+    @keyframes moverHeader {
+        from {
+        transform: translate3d(0, 0, 0);
+        font-size: 4vw; 
+        }
+        to {
+            transform: translate3d(-40vw, -45vh, 0);
+            font-size: 3vw;
+        }
+    }
+}
